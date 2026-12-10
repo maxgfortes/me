@@ -1,0 +1,32 @@
+{
+  "id": "./store.html",
+  "name": "Rockstar North \u2014 Vintage 2000s Clothing",
+  "short_name": "Rockstar North",
+  "description": "Discover curated vintage Abercrombie, Hollister and American Eagle from the 2000s.",
+  "lang": "en-US",
+  "start_url": "./store.html",
+  "scope": "./store.html",
+  "display": "standalone",
+  "background_color": "#333333",
+  "theme_color": "#333333",
+  "icons": [
+    {
+      "src": "./store-assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./store-assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./store-assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
