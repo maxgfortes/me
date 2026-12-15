@@ -37,8 +37,6 @@ body {
     align-items: center;
 }
 
-/* HEADER */
-
 .nav-top {
     position: fixed;
     padding-top: (safe-area-inset-top);
