@@ -1,0 +1,37 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>PowerShot</title>
+<link rel="manifest" href="/cam/manifest.webmanifest">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PowerShot">
+<link rel="apple-touch-icon" href="/cam/icons/icon-180.png">
+<link rel="icon" href="/cam/icons/icon-192.png">
+<link rel="apple-touch-startup-image" href="/cam/splash/1290x2796.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1284x2778.png" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1206x2622.png" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1320x2868.png" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1179x2556.png" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1170x2532.png" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1080x2340.png" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1242x2688.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/828x1792.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1125x2436.png" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/1242x2208.png" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/750x1334.png" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="/cam/splash/640x1136.png" media="(device-width:320px) and (device-height:568px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+
+<link rel="stylesheet" href="/cam/style.css"></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.5 4.6 13.4h5.9l-1.9 9.1 9.2-12.4h-6.1z"/><path class="sl" d="M3 3.5 21 21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="flip" viewBox="0 0 28 24"><path fill-rule="evenodd" d="M9.4 3.6 10.6 2h6.8l1.2 1.6h3.4A2.9 2.9 0 0 1 25 6.5v11A2.9 2.9 0 0 1 22 20.4H6A2.9 2.9 0 0 1 3 17.5v-11A2.9 2.9 0 0 1 6 3.6zM14 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.600z"/><path d="M11.6 12a2.4 2.4 0 0 1 4-1.7M16.4 12a2.4 2.4 0 0 1-4 1.700" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+</defs></svg>
+<main id="app">
+<header class="top"><button id="fl" class="btn" data-m="auto"><svg><use href="#bolt"/></svg><span>Auto</span></button><button id="flip" class="btn round" aria-label="Virar câmera"><svg><use href="#flip"/></svg></button></header>
+<section class="well"><div class="lcd"><canvas id="cv"></canvas><div id="pop"></div></div></section>
+<footer class="bar"><button id="thumb" aria-label="Última foto"></button><button id="shutter" aria-label="Tirar foto"><i></i></button><span class="plate">35<small>mm</small></span></footer>
+</main><video playsinline muted autoplay></video>
+<script src="/cam/app.js"></script></body></html>
