@@ -277,3 +277,114 @@ video {
     opacity: 0;
     pointer-events: none;
 }
+
+@media (min-width: 900px) {
+    :root {
+        --h: min(calc(100vh - 60px), calc((100vw - 260px) * 4 / 3));
+    }
+
+    @supports (height: 100dvh) {
+        :root {
+            --h: min(calc(100dvh - 60px), calc((100vw - 260px) * 4 / 3));
+        }
+    }
+
+    html,
+    body {
+        background: #050505;
+    }
+
+    .app {
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(var(--h) * 3 / 4 + 260px);
+        flex-direction: row;
+        align-items: stretch;
+        box-shadow: 0 0 80px #000;
+    }
+
+    .nav-top {
+        padding: 0 20px;
+    }
+
+    .well {
+        width: auto;
+        height: 100%;
+        flex: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .lcd {
+        width: calc(var(--h) * 3 / 4);
+        height: var(--h);
+        aspect-ratio: auto;
+    }
+
+    .nav-bottom {
+        width: 260px;
+        height: 100%;
+        flex: none;
+        padding-top: 60px;
+        justify-content: space-between;
+        border-top: 0 !important;
+        border-left: 1px solid #222;
+    }
+
+    .nav-bottom:not(:has(#thumb[style*=url])):before {
+        display: none;
+    }
+
+    .nav-bottom-area {
+        flex: 1;
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 36px;
+        padding: 20px;
+    }
+
+    .nav-bottom-boxes {
+        width: auto;
+        height: auto;
+    }
+
+    .nav-bottom-boxes:nth-child(3) {
+        order: 1;
+    }
+
+    .nav-bottom-boxes:nth-child(2) {
+        order: 2;
+    }
+
+    .nav-bottom-boxes:nth-child(1) {
+        order: 3;
+    }
+
+    .nav-bottom-footer {
+        padding: 10px 16px 20px;
+    }
+
+    .btn,
+    .take-btn,
+    .thumb {
+        cursor: pointer;
+    }
+
+    .btn:hover {
+        filter: brightness(1.15);
+    }
+
+    .take-btn:hover {
+        filter: brightness(.94);
+    }
+
+    .thumb:hover {
+        transform: rotate(0deg) scale(1.05);
+    }
+
+    .nav-bottom-footer a:hover {
+        color: #888;
+    }
+}
