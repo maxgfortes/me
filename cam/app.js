@@ -12,7 +12,7 @@ vec3 b=(S(v+e*vec2(1.6,0.))+S(v-e*vec2(1.6,0.))+S(v+e*vec2(0.,1.6))+S(v-e*vec2(0
 vec3 w=(S(v+e*vec2(6.,3.))+S(v-e*vec2(6.,3.))+S(v+e*vec2(-3.,6.))+S(v-e*vec2(-3.,6.)))*.25;
 vec3 x=mix(a,b,.5)+max(w-.65,0.)*.7;float l=dot(x,vec3(.299,.587,.114));
 float g=exp(-d*5.);x*=1.-f*.6+f*1.8*g;x+=f*l*l*.3*g;
-l=dot(x,vec3(.299,.587,.114));x=mix(vec3(l),x,1.15);  // saturação reduzida (era 1.4)
+l=dot(x,vec3(.299,.587,.114));x=mix(vec3(l),x,.575);
 x*=vec3(1.01,1.00,.98);                                  // menos amarelo/quente (era 1.05,1.01,.93)
 x=(x-.5)*1.15+.5;x=mix(x,smoothstep(0.,1.,x),.4);x=x*.95+.025;x*=1.-d*1.25;
 x+=(vec3(h(v*r),h(v*r+7.),h(v*r+13.))-.5)*.03+(h(v*r+3.)-.5)*.06*(1.-l);
