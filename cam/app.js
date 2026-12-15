@@ -6,15 +6,15 @@ const VS='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4
 const FS=`precision highp float;varying vec2 v;uniform sampler2D t;uniform vec2 r,k;uniform float f,m,s;
 float h(vec2 q){return fract(sin(dot(q+s,vec2(12.9898,78.233)))*43758.5453);}
 vec3 S(vec2 q){vec2 u=(q-.5)*k+.5;u.x=mix(u.x,1.-u.x,m);return texture2D(t,u).rgb;}
-void main(){vec2 c=v-.5,e=1./r;float d=dot(c,c);vec2 o=c*d*.02;
+void main(){vec2 c=v-.5,e=1./r;float d=dot(c,c);vec2 o=c*d*.0;
 vec3 a=vec3(S(v+o).r,S(v).g,S(v-o).b);
 vec3 b=(S(v+e*vec2(1.6,0.))+S(v-e*vec2(1.6,0.))+S(v+e*vec2(0.,1.6))+S(v-e*vec2(0.,1.6)))*.25;
 vec3 w=(S(v+e*vec2(6.,3.))+S(v-e*vec2(6.,3.))+S(v+e*vec2(-3.,6.))+S(v-e*vec2(-3.,6.)))*.25;
-vec3 x=mix(a,b,.5)+max(w-.65,0.)*.7;float l=dot(x,vec3(.299,.587,.114));
+vec3 x=mix(a,b,.4)+max(w-.65,0.)*.7;float l=dot(x,vec3(.299,.587,.114));
 float g=exp(-d*5.);x*=1.-f*.6+f*1.8*g;x+=f*l*l*.3*g;
-l=dot(x,vec3(.299,.587,.114));x=mix(vec3(l),x,.75);
-x*=vec3(1.01,1.00,.98);
-x=(x-.5)*1.15+.5;x=mix(x,smoothstep(0.,1.,x),.4);x=x*.95+.025;x*=1.-d*1.25;
+l=dot(x,vec3(.299,.587,.114));x=mix(vec3(l),x,.65);
+x*=vec3(1.01,.98,.94);
+x=(x-.5)*1.15+.5;x=mix(x,smoothstep(0.,1.,x),.4);x=x*.95+.025;x*=1.-d*.27;
 x+=(vec3(h(v*r),h(v*r+7.),h(v*r+13.))-.5)*.03+(h(v*r+3.)-.5)*.06*(1.-l);
 gl_FragColor=vec4(clamp(x,0.,1.),1.);}`;
 const pr=gl.createProgram();[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]].forEach(([t,s])=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(pr,o)});
@@ -25,7 +25,7 @@ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
 [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]].forEach(([a,b])=>gl.texParameteri(gl.TEXTURE_2D,a,b));
 gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
 const U={};['k','r','f','m','s'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
-let face='environment',stream,busy=0,mode='auto',last,ctx;const ZOOM=1.3;
+let face='environment',stream,busy=0,mode='auto',last,ctx;const ZOOM=1.2;
 function draw(w,h,f=0,m=face==='user'?1:0){
  if(cv.width!=w){cv.width=w;cv.height=h;gl.viewport(0,0,w,h)}
  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,vid);

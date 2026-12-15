@@ -1,37 +1,97 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>PowerShot</title>
-<link rel="manifest" href="/cam/manifest.webmanifest">
-<meta name="theme-color" content="#000000">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="PowerShot">
-<link rel="apple-touch-icon" href="/cam/icons/icon-180.png">
-<link rel="icon" href="/cam/icons/icon-192.png">
-<link rel="apple-touch-startup-image" href="/cam/splash/1290x2796.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1284x2778.png" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1206x2622.png" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1320x2868.png" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1179x2556.png" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1170x2532.png" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1080x2340.png" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1242x2688.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/828x1792.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1125x2436.png" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/1242x2208.png" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/750x1334.png" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
-<link rel="apple-touch-startup-image" href="/cam/splash/640x1136.png" media="(device-width:320px) and (device-height:568px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+  <title>PowerPhoto</title>
+  <link rel="manifest" href="/cam/manifest.webmanifest">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PowerPhoto">
+  <link rel="apple-touch-icon" href="/cam/icons/icon-180.png">
+  <link rel="icon" href="/cam/icons/icon-192.png">
 
-<link rel="stylesheet" href="/cam/style.css"></head>
+  <link rel="apple-touch-startup-image" href="/cam/splash/1290x2796.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1284x2778.png" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1206x2622.png" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1320x2868.png" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1179x2556.png" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1170x2532.png" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1080x2340.png" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1242x2688.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/828x1792.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1125x2436.png" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/1242x2208.png" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/750x1334.png" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+  <link rel="apple-touch-startup-image" href="/cam/splash/640x1136.png" media="(device-width:320px) and (device-height:568px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+
+  <link rel="stylesheet" href="/cam/style.css">
+</head>
+
 <body>
-<svg width="0" height="0" style="position:absolute"><defs>
-<symbol id="bolt" viewBox="0 0 24 24"><path d="M13.6 1.5 4.6 13.4h5.9l-1.9 9.1 9.2-12.4h-6.1z"/><path class="sl" d="M3 3.5 21 21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-<symbol id="flip" viewBox="0 0 28 24"><path fill-rule="evenodd" d="M9.4 3.6 10.6 2h6.8l1.2 1.6h3.4A2.9 2.9 0 0 1 25 6.5v11A2.9 2.9 0 0 1 22 20.4H6A2.9 2.9 0 0 1 3 17.5v-11A2.9 2.9 0 0 1 6 3.6zM14 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.600z"/><path d="M11.6 12a2.4 2.4 0 0 1 4-1.7M16.4 12a2.4 2.4 0 0 1-4 1.700" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-</defs></svg>
-<main id="app">
-<header class="top"><button id="fl" class="btn" data-m="auto"><svg><use href="#bolt"/></svg><span>Auto</span></button><button id="flip" class="btn round" aria-label="Virar câmera"><svg><use href="#flip"/></svg></button></header>
-<section class="well"><div class="lcd"><canvas id="cv"></canvas><div id="pop"></div></div></section>
-<footer class="bar"><button id="thumb" aria-label="Última foto"></button><button id="shutter" aria-label="Tirar foto"><i></i></button><span class="plate">35<small>mm</small></span></footer>
-</main><video playsinline muted autoplay></video>
-<script src="/cam/app.js"></script></body></html>
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <symbol id="bolt" viewBox="2.5 5.5 36 48">
+        <g transform="matrix(1 0 0 -1 0 58.5234375)"><path d="M 7.541015625,26.017578125 L 20.001953125,26.017578125 L 13.298828125,8.03515625 C 12.955078125,7.1328125 13.771484375,6.7890625 14.330078125,7.4765625 L 33.408203125,31.474609375 C 33.6015625,31.7109375 33.73046875,31.904296875 33.73046875,32.140625 C 33.73046875,32.291015625 33.666015625,32.505859375 33.30078125,32.505859375 L 20.83984375,32.505859375 L 27.54296875,50.466796875 C 27.88671875,51.390625 27.048828125,51.734375 26.490234375,51.025390625 L 7.412109375,27.048828125 C 7.240234375,26.8125 7.08984375,26.619140625 7.08984375,26.3828125 C 7.08984375,26.232421875 7.17578125,26.017578125 7.541015625,26.017578125 Z"/></g>
+      </symbol>
+
+      <symbol id="bolt-slash" viewBox="2.5 5.5 36 48">
+        <g transform="matrix(1 0 0 -1 0 58.5234375)"><path d="M 28.015625,24.70703125 L 33.408203125,31.474609375 C 33.6015625,31.7109375 33.73046875,31.904296875 33.73046875,32.140625 C 33.73046875,32.291015625 33.666015625,32.505859375 33.30078125,32.505859375 L 20.83984375,32.505859375 L 27.54296875,50.466796875 C 27.88671875,51.390625 27.048828125,51.734375 26.490234375,51.025390625 L 15.51171875,37.2109375 Z M 36.609375,12.2890625 C 36.82421875,12.07421875 37.16796875,12.07421875 37.3828125,12.2890625 C 37.576171875,12.482421875 37.59765625,12.84765625 37.3828125,13.0625 L 4.2109375,46.234375 C 4.060546875,46.384765625 3.65234375,46.427734375 3.458984375,46.234375 C 3.244140625,46.01953125 3.244140625,45.67578125 3.458984375,45.4609375 Z M 14.330078125,7.4765625 L 25.330078125,21.3125 L 12.8046875,33.81640625 L 7.412109375,27.048828125 C 7.240234375,26.8125 7.08984375,26.619140625 7.08984375,26.3828125 C 7.08984375,26.232421875 7.17578125,26.017578125 7.541015625,26.017578125 L 20.001953125,26.017578125 L 13.298828125,8.03515625 C 12.955078125,7.1328125 13.771484375,6.7890625 14.330078125,7.4765625 Z"/></g>
+      </symbol>
+
+      <symbol id="flip" viewBox="4 2 53 42">
+        <g transform="matrix(1 0 0 -1 0 45.50390625)"><path stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" d="M 11.0,3.330078125 L 49.5859375,3.330078125 C 53.173828125,3.330078125 55.107421875,5.28515625 55.107421875,8.8515625 L 55.107421875,31.560546875 C 55.107421875,35.10546875 53.173828125,37.08203125 49.5859375,37.08203125 L 43.248046875,37.08203125 C 41.443359375,37.08203125 41.03515625,37.125 39.853515625,38.435546875 L 37.919921875,40.583984375 C 36.73828125,41.873046875 35.943359375,42.173828125 33.9453125,42.173828125 L 25.953125,42.173828125 C 23.955078125,42.173828125 23.16015625,41.873046875 21.978515625,40.583984375 L 20.06640625,38.435546875 C 18.927734375,37.16796875 18.43359375,37.08203125 16.650390625,37.08203125 L 11.0,37.08203125 C 7.390625,37.08203125 5.478515625,35.10546875 5.478515625,31.560546875 L 5.478515625,8.8515625 C 5.478515625,5.28515625 7.390625,3.330078125 11.0,3.330078125 Z M 11.04296875,4.3828125 C 8.185546875,4.3828125 6.53125,5.9296875 6.53125,8.89453125 L 6.53125,31.49609375 C 6.53125,34.482421875 8.185546875,36.029296875 11.04296875,36.029296875 L 16.650390625,36.029296875 C 18.626953125,36.029296875 19.46484375,36.1796875 20.646484375,37.490234375 L 22.580078125,39.638671875 C 23.783203125,40.9921875 24.40625,41.12109375 25.931640625,41.12109375 L 33.966796875,41.12109375 C 35.4921875,41.12109375 36.13671875,40.9921875 37.33984375,39.638671875 L 39.251953125,37.490234375 C 40.43359375,36.1796875 41.29296875,36.029296875 43.26953125,36.029296875 L 49.521484375,36.029296875 C 52.400390625,36.029296875 54.0546875,34.482421875 54.0546875,31.49609375 L 54.0546875,8.89453125 C 54.0546875,5.9296875 52.400390625,4.3828125 49.521484375,4.3828125 Z M 30.29296875,32.0546875 C 27.435546875,32.0546875 24.513671875,30.787109375 22.451171875,28.724609375 C 22.0859375,28.337890625 22.0859375,27.97265625 22.322265625,27.7578125 C 22.6015625,27.521484375 22.859375,27.54296875 23.203125,27.865234375 C 25.609375,30.078125 27.88671875,30.9375 30.29296875,30.9375 C 35.341796875,30.9375 39.337890625,27.349609375 40.08984375,22.34375 L 37.490234375,22.34375 C 37.060546875,22.34375 36.931640625,22.0 37.16796875,21.65625 L 39.875,17.4453125 C 40.326171875,16.71484375 40.927734375,16.7578125 41.357421875,17.4453125 L 44.04296875,21.65625 C 44.279296875,22.064453125 44.236328125,22.34375 43.78515625,22.34375 L 41.185546875,22.34375 C 40.34765625,28.14453125 35.87890625,32.0546875 30.29296875,32.0546875 Z M 16.80078125,19.744140625 L 19.400390625,19.744140625 C 20.23828125,13.921875 24.685546875,10.033203125 30.29296875,10.033203125 C 33.150390625,10.033203125 36.05078125,11.30078125 38.11328125,13.36328125 C 38.5,13.75 38.478515625,14.115234375 38.2421875,14.330078125 C 37.984375,14.56640625 37.7265625,14.5234375 37.3828125,14.201171875 C 34.9765625,11.98828125 32.677734375,11.150390625 30.29296875,11.150390625 C 25.22265625,11.150390625 21.2265625,14.73828125 20.474609375,19.744140625 L 23.095703125,19.744140625 C 23.525390625,19.744140625 23.654296875,20.087890625 23.41796875,20.431640625 L 20.7109375,24.642578125 C 20.23828125,25.3515625 19.63671875,25.330078125 19.20703125,24.642578125 L 16.54296875,20.431640625 C 16.28515625,20.0234375 16.349609375,19.744140625 16.80078125,19.744140625 Z"/></g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main class="app" id="app">
+    <div class="nav-top">
+        <div class="nav-top-boxes left">
+            <button id="fl" class="btn" data-m="auto">
+                <svg><use href="#bolt"/></svg>
+                <span>Auto</span>
+            </button>
+        </div>
+        <div class="nav-top-boxes">
+            <div class="app-logo"><img src="/cam/img/logo.png" alt="PowerPhoto"></div>
+        </div>
+        <div class="nav-top-boxes right">
+            <button id="flip" class="btn" aria-label="Virar câmera">
+                <svg><use href="#flip"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <section class="well">
+      <div class="lcd">
+        <canvas id="cv"></canvas>
+        <div id="pop"></div>
+      </div>
+    </section>
+
+    <div class="nav-bottom">
+        <div class="nav-bottom-area">
+            <div class="nav-bottom-boxes">
+                <button class="thumb" id="thumb" aria-label="Última foto"></button>
+            </div>
+            <div class="nav-bottom-boxes">
+                <button class="take-btn" id="shutter" aria-label="Tirar foto"></button>
+            </div>
+            <div class="nav-bottom-boxes">
+                <div class="plate">35<small>mm</small></div>
+            </div>
+        </div>
+        <div class="nav-bottom-footer">
+            <p>todas suas fotos são processadas localmente. criado por <a href="/index.html">maxgfortes</a></p>
+        </div>
+    </div>
+  </main>
+
+  <video playsinline muted autoplay></video>
+
+  <script src="/cam/app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
- "name": "PowerShot",
- "short_name": "PowerShot",
+ "name": "PowerPhoto",
+ "short_name": "PowerPhoto",
  "start_url": "/cam.html",
  "scope": "/cam.html",
  "display": "standalone",
