@@ -2,7 +2,7 @@ const STAMP=false; // true = carimbo de data laranja nas fotos
 const $=s=>document.querySelector(s),cv=$('#cv'),vid=$('video'),pop=$('#pop'),th=$('#thumb'),
 gl=cv.getContext('webgl',{preserveDrawingBuffer:true,antialias:false}),wait=ms=>new Promise(r=>setTimeout(r,ms));
 const VS='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0,1);}';
-// Filtro: CCD compacta anos 2000 (CA, suavidade, bloom, cor saturada/quente, contraste, vinheta, ruido, flash direto)
+// Filtro: CCD compacta anos 2000 (CA, suavidade, bloom, cor mais neutra, contraste, vinheta, ruido, flash direto)
 const FS=`precision highp float;varying vec2 v;uniform sampler2D t;uniform vec2 r,k;uniform float f,m,s;
 float h(vec2 q){return fract(sin(dot(q+s,vec2(12.9898,78.233)))*43758.5453);}
 vec3 S(vec2 q){vec2 u=(q-.5)*k+.5;u.x=mix(u.x,1.-u.x,m);return texture2D(t,u).rgb;}
@@ -12,9 +12,10 @@ vec3 b=(S(v+e*vec2(1.6,0.))+S(v-e*vec2(1.6,0.))+S(v+e*vec2(0.,1.6))+S(v-e*vec2(0
 vec3 w=(S(v+e*vec2(6.,3.))+S(v-e*vec2(6.,3.))+S(v+e*vec2(-3.,6.))+S(v-e*vec2(-3.,6.)))*.25;
 vec3 x=mix(a,b,.5)+max(w-.65,0.)*.7;float l=dot(x,vec3(.299,.587,.114));
 float g=exp(-d*5.);x*=1.-f*.6+f*1.8*g;x+=f*l*l*.3*g;
-l=dot(x,vec3(.299,.587,.114));x=mix(vec3(l),x,1.4);x*=vec3(1.05,1.01,.93);
-x=(x-.5)*1.2+.5;x=mix(x,smoothstep(0.,1.,x),.45);x=x*.93+.035;x*=1.-d*1.3;
-x+=(vec3(h(v*r),h(v*r+7.),h(v*r+13.))-.5)*.035+(h(v*r+3.)-.5)*.07*(1.-l);
+l=dot(x,vec3(.299,.587,.114));x=mix(vec3(l),x,1.15);  // saturação reduzida (era 1.4)
+x*=vec3(1.01,1.00,.98);                                  // menos amarelo/quente (era 1.05,1.01,.93)
+x=(x-.5)*1.15+.5;x=mix(x,smoothstep(0.,1.,x),.4);x=x*.95+.025;x*=1.-d*1.25;
+x+=(vec3(h(v*r),h(v*r+7.),h(v*r+13.))-.5)*.03+(h(v*r+3.)-.5)*.06*(1.-l);
 gl_FragColor=vec4(clamp(x,0.,1.),1.);}`;
 const pr=gl.createProgram();[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]].forEach(([t,s])=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(pr,o)});
 gl.linkProgram(pr);gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
