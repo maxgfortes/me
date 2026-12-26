@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#121214">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com https://www.google.com; style-src 'self'; img-src 'self'; font-src 'self'; frame-src https://www.google.com; connect-src 'self' https://*.googleapis.com https://*.cloudfunctions.net https://www.google.com http://127.0.0.1:* ; form-action 'none'; base-uri 'none'">
+  <title>Painel | King Mine Studios</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="entrada" class="entrada" hidden>
+    <form id="form-entrar" class="cartao">
+      <img src="logo.png" alt="King Mine Studios" width="280">
+      <h1>Painel administrativo</h1>
+      <label>E-mail <input name="email" type="email" autocomplete="username" required></label>
+      <label>Senha <input name="senha" type="password" autocomplete="current-password" required></label>
+      <button class="primario">Entrar</button>
+      <button type="button" id="nova-senha">Criar ou trocar senha</button>
+      <p class="erro" role="alert"></p>
+    </form>
+  </main>
+  <div id="painel" hidden>
+    <header>
+      <img src="logo.png" alt="King Mine Studios" height="40">
+      <nav aria-label="Seções"></nav>
+      <div class="conta"><span id="quem"></span><button id="sair">Sair</button></div>
+    </header>
+    <main id="conteudo" tabindex="-1"></main>
+  </div>
+  <p id="carregando">Carregando</p>
+  <dialog id="dialogo"></dialog>
+  <div id="avisos" role="status"></div>
+  <noscript>O painel precisa de JavaScript.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
