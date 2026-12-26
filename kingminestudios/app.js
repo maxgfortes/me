@@ -5,7 +5,7 @@ import { getFirestore, collection, query, orderBy, limit, onSnapshot, connectFir
 import { getFunctions, httpsCallable, connectFunctionsEmulator } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-functions.js";
 
 const $ = (s) => document.querySelector(s);
-const local = location.hostname === "127.0.0.1" && !firebaseConfig.projectId;
+const local = location.hostname === "127.0.0.1" && location.search === "?emulador";
 /** Todo texto vindo do banco entra como texto, nunca como HTML. */
 function el(tag, props = {}, ...filhos) { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) { if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v === true) e.setAttribute(k, ""); else if (v !== false && v != null) e.setAttribute(k, v); } e.append(...filhos.flat().filter((x) => x != null)); return e; }
 function avisar(texto, ruim) { const p = el("p", { class: ruim ? "ruim" : "" }, texto); $("#avisos").append(p); setTimeout(() => p.remove(), 5000); }
