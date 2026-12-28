@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Happy Birthday!</title>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="public/img/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="public/img/icon-app.png">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+  <link rel="canonical" href="https://www.rockstarnorth.pw/nastya/">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="src/styles/root.css?v=2">
+  <link rel="stylesheet" href="src/styles/layout.css?v=2">
+  <link rel="stylesheet" href="src/styles/layout-desktop.css?v=2">
+
+  <meta property="og:site_name" content="Happy Birthday Anastasia!">
+  <meta property="og:title" content="Happy Birthday Anastasia!">
+  <meta property="og:description" content="I hope you have one of the best birthdays ever!">
+  <meta property="og:url" content="https://www.rockstarnorth.pw/nastya/">
+  <meta property="og:image" content="https://www.rockstarnorth.pw/nastya/public/img/share-icon.png">
+  <meta property="og:image:alt" content="A special birthday celebration for Anastasia">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Happy Birthday Anastasia!">
+  <meta name="twitter:description" content="I hope you have one of the best birthdays ever!">
+  <meta name="twitter:image" content="https://www.rockstarnorth.pw/nastya/public/img/share-icon.png">
+</head>
+<body>
+
+    <div class="toolbar">
+        <button class="glass icon-btn" id="musicBtn" type="button" data-i18n-label="music-play" aria-label="Play music" hidden>
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4.2" height="15" rx="1.3"/><rect x="13.8" y="4.5" width="4.2" height="15" rx="1.3"/></svg>
+        </button>
+        <div class="glass segmented" role="group" data-i18n-label="language-label" aria-label="Language">
+            <button type="button" id="lEnglish" lang="en" aria-label="English" title="English" aria-pressed="true">EN</button>
+            <button type="button" id="lRussian" lang="ru" aria-label="Русский" title="Русский" aria-pressed="false">РУ</button>
+            <button type="button" id="lPortuguese" lang="pt" aria-label="Português" title="Português" aria-pressed="false">PT</button>
+        </div>
+    </div>
+
+    <div class="intro on-media" id="introScreen">
+        <div class="intro-content">
+            <p class="large-title" data-i18n="intro-title">Anastasia</p>
+            <p class="body-large secondary" data-i18n="intro-sub">I made a little something just for you</p>
+            <button class="btn btn-prominent" type="button" id="introBtn" data-i18n="start-btn">Start</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" src="public/audio/song.mp3" loop preload="auto"></audio>
+
+    <main id="page" inert>
+
+        <section class="hero on-media">
+            <div class="container">
+                <h1 class="display" data-i18n="welcome-text">Happy <br>Birthday, Anastasia!</h1>
+                <p class="body-large" data-i18n="welcome-sub">I wish you the most amazing birthday! I hope you feel incredibly happy!</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container section-header reveal">
+                <h2 class="large-title" data-i18n="aboutyou-title">Getting to Know You</h2>
+                <p class="body-large secondary" data-i18n="aboutyou-sub">Just a few of the things I love about you</p>
+            </div>
+            <ul class="cards">
+                <li class="card">
+                    <img src="public/img/ana4.png" alt="Anastasia smiling">
+                    <div class="card-body">
+                        <h3 class="headline" data-i18n="aboutyou-card1-title">Your smile</h3>
+                        <p class="secondary" data-i18n="aboutyou-card1-text">Honestly, I love your smiles. Every time you smile, even my worst days become better, and seeing you happy makes me happy too.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="public/img/ana2.png" alt="Anastasia talking and expressing herself">
+                    <div class="card-body">
+                        <h3 class="headline" data-i18n="aboutyou-card2-title">The way you talk</h3>
+                        <p class="secondary" data-i18n="aboutyou-card2-text">I could listen to you for hours and never get bored. I love the way you talk, how intelligent you are, and how well you know how to put your thoughts into words.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="public/img/ana3.png" alt="Anastasia expressing her feelings and affection">
+                    <div class="card-body">
+                        <h3 class="headline" data-i18n="aboutyou-card3-title">The way you express yourself</h3>
+                        <p class="secondary" data-i18n="aboutyou-card3-text">Without a doubt, this is one of the things I love most about you. Even when you act indifferent, I know you feel things more deeply than I do. I love how you show affection through little gestures, and I feel like I understand your "ok", "idgaf" and "idc" pretty well hahaha.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="timeline on-media" data-i18n-label="timeline-label" aria-label="Our story">
+            <ol class="timeline-list">
+                <li class="timeline-item">
+                    <p class="headline" data-i18n="timeline-1">The first time we met</p>
+                    <time class="secondary" datetime="2026-05">May 2026</time>
+                </li>
+                <li class="timeline-item">
+                    <p class="headline" data-i18n="timeline-2">Our first messages</p>
+                    <time class="secondary" datetime="2026-05">May 2026</time>
+                </li>
+                <li class="timeline-item">
+                    <p class="headline" data-i18n="timeline-3">Our first call</p>
+                    <time class="secondary" datetime="2026-06">June 2026</time>
+                </li>
+                <li class="timeline-item">
+                    <p class="headline" data-i18n="timeline-4">The first time we played games, watched movies, and did things together</p>
+                    <time class="secondary" datetime="2026-06">June 2026</time>
+                </li>
+                <li class="timeline-item">
+                    <p class="headline" data-i18n="timeline-5">Our intimacy</p>
+                    <time class="secondary" datetime="2026-07">July 2026</time>
+                </li>
+                <li class="timeline-item">
+                    <p class="headline" data-i18n="timeline-6">Where we are today</p>
+                    <time class="secondary" datetime="2026-08">August 2026</time>
+                </li>
+            </ol>
+        </section>
+
+        <section class="count on-media">
+            <div class="container">
+                <h2 class="title3 secondary" data-i18n="count-title">How long I've loved you</h2>
+                <div class="counter" id="counter" role="timer"></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container section-header reveal">
+                <h2 class="large-title" data-i18n="why-title">Why Are You So Special?</h2>
+                <p class="body-large secondary" data-i18n="why-sub">Because you make my life better every single day!</p>
+            </div>
+            <ul class="container why-grid">
+                <li class="why-card reveal">
+                    <img src="public/img/we.png" alt="A picture of the two of us together" loading="lazy">
+                    <div class="why-text">
+                        <h3 class="title3" data-i18n="why-block1-title">You make everything better</h3>
+                        <p class="secondary" data-i18n="why-block1-text">Being with you turns an ordinary day into something I genuinely look forward to.</p>
+                    </div>
+                </li>
+                <li class="why-card reveal">
+                    <img src="public/img/mc.png" alt="The two of us playing Minecraft together" loading="lazy">
+                    <div class="why-text">
+                        <h3 class="title3" data-i18n="why-block2-title">My favorite teammate</h3>
+                        <p class="secondary" data-i18n="why-block2-text">Even when we're playing a silly game like Minecraft, I just love doing anything and everything with you.</p>
+                    </div>
+                </li>
+                <li class="why-card reveal">
+                    <img src="public/img/sleep.png" alt="The two of us falling asleep together" loading="lazy">
+                    <div class="why-text">
+                        <h3 class="title3" data-i18n="why-block3-title">Falling asleep with you</h3>
+                        <p class="secondary" data-i18n="why-block3-text">Even through a screen, just knowing you're there before I fall asleep makes me feel so much closer to you.</p>
+                    </div>
+                </li>
+                <li class="why-card reveal">
+                    <img src="public/img/kiss.png" alt="A special moment we shared through a kiss" loading="lazy">
+                    <div class="why-text">
+                        <h3 class="title3" data-i18n="why-block4-title">I feel safe enough to be vulnerable with you</h3>
+                        <p class="secondary" data-i18n="why-block4-text">Whenever I have something on my mind, no matter how stupid or silly it might seem, I feel safe enough to share it with you.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section finish">
+            <div class="container reading reveal">
+                <h2 class="large-title" data-i18n="finish-title">And that's why I chose you</h2>
+                <p class="body-large" data-i18n="finish-sub">I've never wanted just a girlfriend. I've always wanted someone to share my life, thoughts, and feelings with, and you're the person I truly chose for that. I want you to always be a part of my life, through the good times and the bad. I chose you because of the way you are, your personality, and everything that makes you who you are. I chose you for you, and that means more to me than anything else in the world.</p>
+                <div class="finish-action">
+                    <p class="secondary" data-i18n="finish-text">Btw, before you go, can I ask you something?</p>
+                    <button class="btn btn-prominent" type="button" id="openOverlay" data-i18n="open-overlay-btn">Yes, let's see the question</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p class="footnote secondary" data-i18n="last-updated">This site was last updated on December 28, 2026</p>
+        </footer>
+    </main>
+
+    <dialog class="question" id="overlay" aria-labelledby="questionTitle">
+        <div class="hearts-container" id="heartsContainer" aria-hidden="true"></div>
+        <div class="sheet">
+            <button class="icon-btn sheet-close" id="closeBtn" type="button" data-i18n-label="close-label" aria-label="Close">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </button>
+            <div class="sheet-view" id="askArea">
+                <h2 class="title3" id="questionTitle" data-i18n="overlay-title">Anastasia</h2>
+                <p class="display" data-i18n="overlay-sub">Will you be my girlfriend forever and ever?</p>
+                <div class="sheet-actions">
+                    <button class="btn btn-prominent yes" type="button" id="yesBtn" data-i18n="yes-btn">YESS, I WANT TO!</button>
+                    <button class="btn btn-secondary" type="button" id="noBtn" data-i18n="no-btn">Nooo, eww</button>
+                </div>
+            </div>
+            <div class="sheet-view" id="responseArea" aria-live="polite" hidden>
+                <p class="display" data-i18n="response-text">YIPPIEEE!! I love you so, so, so, SO MUCHHH!</p>
+                <div class="sheet-actions">
+                    <button class="btn btn-secondary" type="button" id="backBtn" data-i18n="back-btn">Close this screen</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+<script src="src/js/main.js?v=3"></script>
+</body>
+</html>
